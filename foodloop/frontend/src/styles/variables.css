@@ -1,0 +1,49 @@
+:root {
+  /* ====== 主色（秋日复古） ====== */
+  --color-background: #F7F2E9;
+  --color-surface: #FBF7EF;
+  --color-primary: #874838;
+  --color-primary-dark: #63372D;
+  --color-text: #3A2922;
+  --color-text-secondary: #89766A;
+
+  /* ====== 辅助色 ====== */
+  --color-sage: #9DAB82;
+  --color-sage-light: #D5E1D3;
+  --color-butter: #E4CB91;
+  --color-butter-light: #F5E6C0;
+  --color-peach: #F3D6B5;
+  --color-rose: #D7A8A6;
+  --color-rose-light: #EFCFC6;
+  --color-blue: #9BAEC6;
+  --color-border: #E5DCCE;
+
+  /* ====== 状态色 ====== */
+  --color-danger: #B65A4A;
+  --color-warning: #C9A13B;
+  --color-success: #7A8B5E;
+
+  /* ====== 圆角（全站统一） ====== */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* ====== 阴影 ====== */
+  --shadow-card: 0 2px 10px rgba(99, 55, 45, 0.06);
+  --shadow-card-hover: 0 6px 18px rgba(99, 55, 45, 0.12);
+  --shadow-pop: 0 12px 32px rgba(99, 55, 45, 0.18);
+
+  /* ====== 字体层级 ====== */
+  --font-sans: -apple-system, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  --fs-h1: 22px;
+  --fs-h2: 17px;
+  --fs-h3: 15px;
+  --fs-body: 14px;
+  --fs-caption: 12px;
+
+  /* ====== 尺寸 ====== */
+  --control-h: 34px;
+  --card-pad: 16px;
+  --gap: 16px;
+}

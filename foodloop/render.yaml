@@ -1,0 +1,13 @@
+# Render 部署配置（FoodLoop）
+# 文档：https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: foodloop
+    runtime: python
+    rootDir: backend
+    buildCommand: "echo 'no build needed'"
+    startCommand: python main.py
+    plan: free
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.0

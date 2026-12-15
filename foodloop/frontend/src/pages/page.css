@@ -1,0 +1,106 @@
+.toolbar {
+  display: flex; gap: 10px; align-items: center; flex-wrap: wrap;
+}
+
+.section-head {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 10px;
+}
+.section-title {
+  font-size: var(--fs-h3); font-weight: 600; color: var(--color-text);
+}
+.placeholder {
+  color: var(--color-text-secondary); font-size: var(--fs-caption);
+  padding: 16px 0; text-align: center;
+  background: var(--color-background);
+  border-radius: var(--radius-sm);
+  border: 1px dashed var(--color-border);
+}
+
+.near-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.near-list__item {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 8px 12px;
+  background: var(--color-background);
+  border-radius: var(--radius-sm);
+  font-size: var(--fs-caption);
+}
+
+.stat-card { text-align: left; }
+.stat-card__label { color: var(--color-text-secondary); font-size: var(--fs-caption); }
+.stat-card__value {
+  font-size: 28px; font-weight: 700; color: var(--color-primary-dark);
+  margin: 6px 0 2px;
+}
+.stat-card__hint { color: var(--color-text-secondary); font-size: 11px; }
+
+.mobile-shortcut {
+  display: none;
+  margin-top: 16px;
+  gap: 10px;
+}
+.mobile-shortcut__item {
+  flex: 1;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  text-align: center;
+  font-size: var(--fs-caption);
+  color: var(--color-text);
+}
+@media (max-width: 900px) {
+  .mobile-shortcut { display: flex; }
+}
+
+/* 数据范围切换 */
+.range-tabs {
+  display: inline-flex;
+  background: var(--color-background);
+  border-radius: var(--radius-pill);
+  padding: 4px;
+  margin: 8px 0 16px;
+  gap: 2px;
+}
+.range-tab {
+  padding: 6px 16px;
+  border: none;
+  background: transparent;
+  color: var(--color-text-secondary);
+  font-size: 13px;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: all .2s;
+}
+.range-tab:hover { color: var(--color-text); }
+.range-tab--active {
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 500;
+}
+
+/* 通用表单网格（Modal 内 2 列布局） */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 18px;
+}
+.form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  text-align: left;
+}
+.form-grid label > * { text-align: left; }
+.form-grid .fc-input,
+.form-grid .fc-select {
+  width: 100%;
+  margin-top: 2px;
+}
+
+.pet-card {
+  text-align: center;
+  padding: 30px;
+}

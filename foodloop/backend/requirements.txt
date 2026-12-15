@@ -1,0 +1,2 @@
+# FoodLoop 后端零依赖（仅用 Python 标准库）
+# 这个文件仅为满足 Render/Python 平台检测，实际无需安装任何包
